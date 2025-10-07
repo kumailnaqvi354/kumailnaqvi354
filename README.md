@@ -2,7 +2,6 @@
 
 # I'm a Software Engineer
 
-- 🔭 I’m currently working as a Blockchain Developer in ByteCorp
 - 💻 Excited to contribute open source development
 - 🌱 I’m currently  doing research on EVM Architecture and DeFi Protocols
 - 👯 I’m looking to collaborate on Ethereum or related
