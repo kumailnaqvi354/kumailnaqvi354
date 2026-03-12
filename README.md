@@ -1,40 +1,30 @@
-### Hi there, I'm KUMAIL ALI👋
+### Hi there, I'm Kumail Ali 👋
 
-# I'm a Software Engineer
+# Software Engineer
 
-- 💻 Excited to contribute open source development
-- 🌱 I’m currently  doing research on EVM Architecture and DeFi Protocols
-- 👯 I’m looking to collaborate on Ethereum or related
-- 📫 How to reach me: [![Twitter URL](https://img.shields.io/twitter/url/https/twitter.com/kumailnaqvi616.svg?style=social&label=Follow%20%40kumailnaqvi616)](https://twitter.com/kumailnaqvi616) <a href="https://www.linkedin.com/in/blockchain-kumail-ali/">
-    <img
-      src="https://img.shields.io/static/v1?logo=linkedin&style=flat-square&color=0072b1&label=LinkedIn&message=%E2%98%86"
-      alt="LinkedIn"
-    />
-  </a>
-  
-<!-- [![Professional GitHub stats](https://github-readme-stats.vercel.app/api?username=kumailnaqvi354)](https://github.com/kumailnaqvi354/github-readme-stats) -->
+Building reliable software, scalable systems, and digital products with real-world impact.
 
-<!--    [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kumailnaqvi354&layout=compact&langs_count=10)](https://github.com/kumailnaqvi354/github-readme-stats)  -->
-</details>
+I work across backend engineering, distributed systems, cloud infrastructure, and blockchain applications — from scalable APIs and event-driven services to smart contracts and full-stack product delivery.
 
-# BLOCKCHAIN STACK
-  ###  EVM 
-  
-      🐍 Ethereum
-      🤖 Polygon
-      🦾 Binance Smart Chain
-      🐍 EVM L2 supported Chains
-      
-  ###  Non-EVM 
-  
-      🤖 Solana
-      💻 Near
+- 💻 Interested in building high-impact products and developer tooling
+- 🌱 Currently exploring protocol design, distributed architectures, and infra systems
+- 👯 Open to collaboration on backend, cloud, and blockchain projects
+- 🌐 Website: [kumailali.com](https://www.kumailali.com/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/blockchain-kumail-ali/) or [Twitter](https://twitter.com/kumailnaqvi616)
 
-# TECH STACK
-  ###  Languages (I have been excelling in)
-  
-      🐍 Solidity
-      🌱 GoLang
-      🤖 Javascript
-      🦾 Typescript 
-      📦 Rust (Beginner)
+## What I Work With
+
+**Languages**  
+TypeScript · JavaScript · Go · Solidity, Rust
+
+**Backend**  
+Node.js · PostgreSQL · MongoDB · Redis · Kafka
+
+**Cloud & Infra**  
+AWS · Docker
+
+**Frontend**  
+React · Next.js
+
+**Blockchain**  
+Ethereum · Polygon · BNB Chain · Solana
