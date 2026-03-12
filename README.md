@@ -10,7 +10,7 @@ I work across backend engineering, distributed systems, cloud infrastructure, an
 - 🌱 Currently exploring protocol design, distributed architectures, and infra systems
 - 👯 Open to collaboration on backend, cloud, and blockchain projects
 - 🌐 Website: [kumailali.com](https://www.kumailali.com/)
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/blockchain-kumail-ali/) or [Twitter](https://twitter.com/kumailnaqvi616)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kumailalinaqvi/) or [Twitter](https://x.com/0xkumail)
 
 ## What I Work With
 
